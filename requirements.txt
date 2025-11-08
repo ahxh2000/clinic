@@ -1,0 +1,18 @@
+# 核心机器学习库
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+
+# 可视化库
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Web应用框架
+streamlit>=1.28.0
+
+# 模型保存
+joblib>=1.1.0
+
+# 数据处理（可选）
+openpyxl>=3.0.0
